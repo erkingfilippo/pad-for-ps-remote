@@ -1,0 +1,6 @@
+{
+  "name": "DualPad",
+  "description": "Controller Bluetooth wireless in orizzontale con layout DualSense, supporto multi-touch, aptica e profilo BluetoothHidDevice standard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

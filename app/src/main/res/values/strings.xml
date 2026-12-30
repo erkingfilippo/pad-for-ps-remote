@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">DualPad</string>
+
+    <!-- Status Bar & Pairing -->
+    <string name="status_disconnected">Disconnesso</string>
+    <string name="status_connecting">Connessione…</string>
+    <string name="status_connected">Connesso</string>
+    <string name="status_disconnecting">Disconnessione…</string>
+    <string name="status_initializing">Avvio HID…</string>
+    <string name="status_ready">Pronto al pairing</string>
+    <string name="status_bt_off">Bluetooth spento</string>
+    <string name="status_no_permission">Permessi BT</string>
+    <string name="status_unsupported">BT HID non supportato</string>
+    <string name="status_error">Errore HID</string>
+
+    <string name="action_pair">Abbina</string>
+    <string name="action_devices">Dispositivi</string>
+    <string name="action_disconnect">Disconnetti</string>
+    <string name="action_connect">Connetti</string>
+    <string name="action_enable_bt">Attiva BT</string>
+    <string name="action_grant_permissions">Concedi permessi</string>
+    <string name="action_close">Chiudi</string>
+    <string name="action_make_discoverable">Rendi visibile (120s)</string>
+    <string name="action_open_bt_settings">Impostazioni BT</string>
+
+    <!-- Haptics & Telemetry -->
+    <string name="cd_haptics_toggle">Attiva o disattiva vibrazione</string>
+    <string name="cd_bluetooth_panel">Gestisci connessione Bluetooth</string>
+    <string name="cd_pairing_button">Avvia abbinamento Bluetooth</string>
+    <string name="cd_battery_sim_hint">Stato HID Bluetooth</string>
+    <string name="cd_fullscreen_toggle">Attiva o disattiva schermo intero</string>
+    <string name="cd_gamepad_icon">Icona controller DualPad</string>
+    <string name="cd_dpad_up">Direzione Su</string>
+    <string name="cd_dpad_down">Direzione Giù</string>
+    <string name="cd_dpad_left">Direzione Sinistra</string>
+    <string name="cd_dpad_right">Direzione Destra</string>
+    <string name="cd_btn_triangle">Triangolo</string>
+    <string name="cd_btn_circle">Cerchio</string>
+    <string name="cd_btn_cross">Croce</string>
+    <string name="cd_btn_square">Quadrato</string>
+    <string name="cd_btn_l1">L1</string>
+    <string name="cd_btn_l2">L2 analogico</string>
+    <string name="cd_btn_r1">R1</string>
+    <string name="cd_btn_r2">R2 analogico</string>
+    <string name="cd_btn_create">Create</string>
+    <string name="cd_btn_options">Options</string>
+    <string name="cd_btn_ps">Tasto Home PS</string>
+    <string name="cd_btn_mute">Muto</string>
+    <string name="cd_touchpad">Touchpad centrale multi-touch</string>
+    <string name="cd_left_stick">Stick analogico sinistro</string>
+    <string name="cd_right_stick">Stick analogico destro</string>
+
+    <!-- Labels -->
+    <string name="label_l1">L1</string>
+    <string name="label_l2">L2</string>
+    <string name="label_r1">R1</string>
+    <string name="label_r2">R2</string>
+    <string name="label_touchpad">TOUCHPAD</string>
+    <string name="label_paired_devices">Dispositivi abbinati</string>
+    <string name="label_no_paired_devices">Nessun dispositivo Bluetooth abbinato. Premi "Rendi visibile" per associare PC, console o tablet.</string>
+    <string name="label_pairing_title">Connessione Gamepad Bluetooth</string>
+    <string name="label_pairing_hint">Il telefono si registra come gamepad HID standard (DualPad Wireless). Su PC/Mac/Android cerca questo telefono tra i dispositivi Bluetooth e collegalo.</string>
+    <string name="label_discoverable_active">Visibilità attiva per %1$d s</string>
+    <string name="label_connected_to">Collegato a %1$s</string>
+    <string name="label_hid_registered">Profilo HID attivo</string>
+    <string name="label_hid_not_registered">Profilo HID in attesa</string>
+    <string name="label_permission_rationale">Per far riconoscere lo smartphone come gamepad Bluetooth standard su Android 12+, consenti l\'accesso ai dispositivi nelle vicinanze.</string>
+    <string name="label_bt_off_hint">Attiva il Bluetooth per registrare il controller wireless e collegarti ai dispositivi abbinati.</string>
+    <string name="label_unsupported_hint">BluetoothHidDevice richiede Android 9 (API 28) o superiore e un chip Bluetooth compatibile.</string>
+    <string name="label_haptic_on">Aptica ON</string>
+    <string name="label_haptic_off">Aptica OFF</string>
+    <string name="label_axis_l">L</string>
+    <string name="label_axis_r">R</string>
+
+    <!-- USB / ADB Socket Mode -->
+    <string name="tab_bluetooth">Bluetooth HID</string>
+    <string name="tab_usb">Cavo USB (ADB)</string>
+    <string name="mode_bt_short">BT</string>
+    <string name="mode_usb_short">USB</string>
+    <string name="status_usb_cable_off">USB scollegato</string>
+    <string name="status_usb_listening">USB in attesa</string>
+    <string name="status_usb_connected">USB connesso</string>
+    <string name="status_usb_off">USB fermo</string>
+    <string name="status_usb_error">Errore USB</string>
+    <string name="label_usb_title">Connessione Cablata USB / ADB</string>
+    <string name="label_usb_hint">Senza root Android non consente di emulare direttamente un dispositivo USB HID hardware: DualPad usa un ponte socket a bassissima latenza via cavo USB (adb forward) per inviare lo stesso report gamepad al PC (es. ViGEm/vgamepad o uinput).</string>
+    <string name="label_usb_cable_connected">Cavo USB rilevato</string>
+    <string name="label_usb_cable_disconnected">Collega il telefono al PC via USB</string>
+    <string name="label_usb_server_active">Socket attivo</string>
+    <string name="label_usb_server_stopped">Socket in pausa</string>
+    <string name="label_usb_command_label">Comando PC (adb forward)</string>
+    <string name="label_usb_tcp_fallback">Fallback TCP (127.0.0.1:%1$d)</string>
+    <string name="action_copy">Copia</string>
+    <string name="label_copied">Copiato</string>
+    <string name="action_usb_start">Avvia server USB</string>
+    <string name="action_usb_stop">Ferma server USB</string>
+    <string name="action_usb_disconnect_client">Disconnetti PC</string>
+    <string name="label_usb_clients">Client connessi: %1$d</string>
+    <string name="label_usb_packets">Pacchetti inviati: %1$d</string>
+    <string name="label_usb_protocol">Frame binario 13 byte (0xD5 0x50 + HID + XOR) · JSON su comando</string>
+    <string name="cd_copy_adb_cmd">Copia comando adb forward</string>
+    <string name="cd_transport_mode">Cambia modalità tra Bluetooth e USB</string>
+</resources>
